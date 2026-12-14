@@ -1,0 +1,24 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+app/.cxx/
+*.apk
+*.aab
+
+# Local SDK & Signing Secrets (NEVER commit!)
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# Prebuilt large native binaries (>100MB GitHub limit; distributed in Release APK)
+app/src/main/jniLibs/arm64-v8a/*.so
+
+# Bundled build tools & IDE caches
+.tools/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
